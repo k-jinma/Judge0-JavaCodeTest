@@ -1,0 +1,13 @@
+{
+  "name": "judge0-test",
+  "version": "1.0.0",
+  "description": "Judge0 API test script for Java multi-class execution",
+  "main": "test_judge0_multiclass.js",
+  "scripts": {
+    "test": "node test_judge0_multiclass.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
+
